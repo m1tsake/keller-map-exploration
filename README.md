@@ -66,3 +66,10 @@ See [verification status](notes/verification.md) for what was rerun during assem
 - Background on constructive cubic reduction: H. Bass, E. H. Connell, D. Wright, *The Jacobian conjecture: reduction of degree and formal expansion of the inverse*, Bull. Amer. Math. Soc. 7 (1982), 287–330.
 
 Research was steered by a human user and developed with ChatGPT assistance. The symbolic checks are provided for inspection and independent reproduction. Corrections and counterexamples to the scoped claims are welcome.
+
+## License
+
+- The project's original Python code is licensed under the [GNU General Public License, version 3 only](LICENSE) (`GPL-3.0-only`). This includes excerpts from those scripts in the documentation.
+- The original documentation in this README and the Markdown files under `notes/` is licensed under [Creative Commons Attribution 4.0 International](LICENSES/CC-BY-4.0.txt) (`CC BY 4.0`). For attribution, credit [m1tsake / Keller Map Exploration](https://github.com/m1tsake/keller-map-exploration).
+
+Third-party material is governed by its own terms.
