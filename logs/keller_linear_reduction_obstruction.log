@@ -1,0 +1,5 @@
+Component rank of H: 17
+Constant directional derivative coefficient rank: 18
+Independent row indices (zero-based): [0, 1, 2, 3, 7, 9, 10, 13, 15, 18, 20, 23, 25, 30, 32, 58, 67, 77]
+Determinant of 18x18 minor: 1
+Only invariant linear hyperplane: s=0, with triangular inverse.

@@ -1,0 +1,5 @@
+# Verification status during repository assembly
+
+2026-12-06. Successful reruns: the ten-dimensional cubic map (exact determinant and all three points), the nine-dimensional quartic map, the 18-dimensional homogeneous map, the nine-dimensional cubic completion rank test (exact rational ranks 211/212), and the linear-reduction coefficient ranks for the 18D map. Logs are in `../logs/`. The 8D quartic map's determinant and collision tests passed; its subsequent rank check was interrupted by the short runtime limit in the initial rerun. Its original script and claimed rank certificate are preserved for reproduction.
+
+The other homogenization/compression certificates and the complete sparse-slice classification were recovered from the original research artifacts. The archived classification includes its own historical logs and verification entry point. These have not all been independently re-executed in this assembly. Exploratory scans are included as historical working code, not independently certified claims. No priority or minimality claim has been verified. A license has not been selected for these materials.

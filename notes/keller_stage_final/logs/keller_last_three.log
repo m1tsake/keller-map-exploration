@@ -1,0 +1,56 @@
+Dimension: 18
+Nonlinear monomials: 52
+Every nonzero nonlinear monomial has total degree 3.
+Exact Jacobian determinant: 1
+Three distinct rational inputs with common image: (0, 0, -1/4, 3/4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1)
+
+Support: ['c', 'd', 's']
+  k=1, coefficient of s*y: (t) v_x=0
+  k=1, coefficient of s*x: (t) v_y=0
+  k=1, coefficient of d*s: (-2) v_d=0
+  k=1, coefficient of s**2: (1) v_u5=0
+  k=1, coefficient of x*y: (t) v_s=0
+  k=2, coefficient of h*s**2*y: (t/6) v_b=0
+  k=2, coefficient of d*s**2*x: (-t) v_q=0
+  k=2, coefficient of s**3*x: (t) v_u2=0
+  k=2, coefficient of s**2*x**2: (3*t) v_z=0
+  k=2, coefficient of s**2*x*y: (-9*t) v_c=0
+  k=2, coefficient of s**2*y**2: (3*t/2) v_h=0
+  k=2, coefficient of s**3*y: (t/2) v_u3=0
+All three supported projection components vanish; l*v=0 contradicts l*v=1.
+
+Support: ['c', 'u5', 's']
+  k=1, coefficient of d*y: (2*t) v_x=0
+  k=1, coefficient of d*x: (2*t) v_y=0
+  k=1, coefficient of x*y: (2*t) v_d=0
+  k=1, coefficient of s**2: (1) v_u5=0
+  k=1, coefficient of d**2: (-1) v_s=0
+  k=2, coefficient of d*s*u5*x: (2*t**2) v_b=0
+  k=2, coefficient of d*s**2*x: (2*t) v_u2=0
+  k=2, coefficient of d*s*x**2: (6*t) v_z=0
+  k=2, coefficient of d*s*x*y: (-18*t) v_c=0
+  k=2, coefficient of d*s*y**2: (3*t) v_h=0
+  k=2, coefficient of d**2*s*x: (-2*t) v_q=0
+  k=2, coefficient of d*s**2*y: (t) v_u3=0
+All three supported projection components vanish; l*v=0 contradicts l*v=1.
+
+Support: ['d', 'u5', 's']
+  k=1, coefficient of u5*y: (-2*t**2) v_x=0
+  k=1, coefficient of u5*x: (-2*t**2) v_y=0
+  k=2, coefficient of c*s*u5*x: (2*t**2) v_b=0
+  k=2, coefficient of s*u5*x**2: (-6*t**2) v_z=0
+  k=2, coefficient of s*u5*x*y: (18*t**2) v_c=0
+  k=2, coefficient of s*u5*y**2: (-3*t**2) v_h=0
+  k=2, coefficient of s*u5**2*x: (-2*t**3) v_q=0
+  k=2, coefficient of s**2*u5*x: (-2*t**2) v_u2=0
+  k=2, coefficient of s**2*u5*y: (-t**2) v_u3=0
+  k=2, coefficient of x**2*y**2: (2*t) v_s=0
+  k=1, coefficient of x*y: (2*t) v_d=0
+  k=3, coefficient of c*s**2*u5*x**2: (6*t**2) v_a=0
+  k=3, coefficient of s**3*u5*x*y: (18*t**2) v_u5=0
+  k=3, coefficient of s**2*u5**2*x**2: (-6*t**3) v_p=0
+  k=3, coefficient of s**3*u5*x**2: (-6*t**2) v_u1=0
+  k=3, coefficient of s**3*u5**2*x: (-2*t**3) v_u7=0
+All three supported projection components vanish; l*v=0 contradicts l*v=1.
+
+All three exceptional supports excluded for every t*m != 0.

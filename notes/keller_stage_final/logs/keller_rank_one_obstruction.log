@@ -1,0 +1,27 @@
+Dimension: 18
+Nonlinear monomials: 52
+Every nonzero nonlinear monomial has total degree 3.
+Exact Jacobian determinant: 1
+Three distinct rational inputs with common image: (0, 0, -1/4, 3/4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1)
+x=0 projection directions: {(1, -v4/9, v2, v3, v4, v5, v6, 0, v8, v9, v10, v11, 0, v13, v14, v15, v16, 0)}
+kernel shape (4, 54)
+chart 0 basis GroebnerBasis([1], l1, l2, l3, domain='GF(1009)', order='lex')
+chart 1 basis GroebnerBasis([1], l0, l2, l3, domain='GF(1009)', order='lex')
+chart 2 basis GroebnerBasis([1], l0, l1, l3, domain='GF(1009)', order='lex')
+chart 3 basis GroebnerBasis([1], l0, l1, l2, domain='GF(1009)', order='lex')
+Projective rank-one obstruction verified.
+kernel shape (13, 54)
+chart 0 basis GroebnerBasis([1], l1, l2, l3, l4, l5, l6, l7, l8, l9, l10, l11, l12, domain='GF(1009)', order='lex')
+chart 1 basis GroebnerBasis([1], l0, l2, l3, l4, l5, l6, l7, l8, l9, l10, l11, l12, domain='GF(1009)', order='lex')
+chart 2 basis GroebnerBasis([1], l0, l1, l3, l4, l5, l6, l7, l8, l9, l10, l11, l12, domain='GF(1009)', order='lex')
+chart 3 basis GroebnerBasis([1], l0, l1, l2, l4, l5, l6, l7, l8, l9, l10, l11, l12, domain='GF(1009)', order='lex')
+chart 4 basis GroebnerBasis([1], l0, l1, l2, l3, l5, l6, l7, l8, l9, l10, l11, l12, domain='GF(1009)', order='lex')
+chart 5 basis GroebnerBasis([1], l0, l1, l2, l3, l4, l6, l7, l8, l9, l10, l11, l12, domain='GF(1009)', order='lex')
+chart 6 basis GroebnerBasis([1], l0, l1, l2, l3, l4, l5, l7, l8, l9, l10, l11, l12, domain='GF(1009)', order='lex')
+chart 7 basis GroebnerBasis([1], l0, l1, l2, l3, l4, l5, l6, l8, l9, l10, l11, l12, domain='GF(1009)', order='lex')
+chart 8 basis GroebnerBasis([1], l0, l1, l2, l3, l4, l5, l6, l7, l9, l10, l11, l12, domain='GF(1009)', order='lex')
+chart 9 basis GroebnerBasis([1], l0, l1, l2, l3, l4, l5, l6, l7, l8, l10, l11, l12, domain='GF(1009)', order='lex')
+chart 10 basis GroebnerBasis([1], l0, l1, l2, l3, l4, l5, l6, l7, l8, l9, l11, l12, domain='GF(1009)', order='lex')
+chart 11 basis GroebnerBasis([1], l0, l1, l2, l3, l4, l5, l6, l7, l8, l9, l10, l12, domain='GF(1009)', order='lex')
+chart 12 basis GroebnerBasis([1], l0, l1, l2, l3, l4, l5, l6, l7, l8, l9, l10, l11, domain='GF(1009)', order='lex')
+Projective rank-one obstruction verified.

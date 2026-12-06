@@ -1,0 +1,15 @@
+Dimension: 10
+Component degrees: [3, 3, 3, 3, 2, 3, 2, 2, 3, 3]
+Exact Jacobian determinant: -2
+Monomial count: 49
+Three distinct inputs with common image: (-1/4, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+G1 = -a*c - a*d**2 + c*d*z - 3*c*y**2 - 3*c*z - d*p - 7*d*y**2 - p*x*y + 3*x*y*z + 4*y**2 + z
+G2 = -b*c - b*d**2 - 3*c*x*z - 9*c*y - d*q - 6*d*x*z - q*x*y + 12*x*y**2 + 3*x*z + y
+G3 = b*h/3 + b*x**2/3 + h*x*z + 3*h*y + 2*x
+G4 = a + x*y*z + 3*y**2 + 3*z
+G5 = b + 3*x*z + 9*y
+G6 = c - d**2 - 2*d*x*y
+G7 = d + x*y
+G8 = h + x**2
+G9 = a*d - a*x*y - c*z + p + 7*y**2
+G10 = b*d - b*x*y + q + 6*x*z

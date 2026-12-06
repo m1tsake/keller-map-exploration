@@ -1,0 +1,5 @@
+Dimension: 18
+Nonlinear monomials: 52
+Every nonzero nonlinear monomial has total degree 3.
+Exact Jacobian determinant: 1
+Three distinct rational inputs with common image: (0, 0, -1/4, 3/4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1)
